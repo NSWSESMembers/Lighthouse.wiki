@@ -1,6 +1,6 @@
 ##Time Picker Code##
 
-function initializeDateTimePicker(n, t) {
+`function initializeDateTimePicker(n, t) {
     $("#reportrange").daterangepicker({
         startDate: moment(n),
         endDate: moment(t),
@@ -39,4 +39,4 @@ function initializeDateTimePicker(n, t) {
     }, function(n, t, i) {
         filterViewModel.dateRangeType(i), filterViewModel.startDate(moment(n)), filterViewModel.endDate(moment(t)), $("#reportrange span").html(n.format("MMMM D, YYYY H:mm") + " - " + t.format("MMMM D, YYYY H:mm"))
     }), $("#reportrange span").html(moment(n).format("MMMM D, YYYY H:mm") + " - " + moment(t).format("MMMM D, YYYY H:mm"))
-}
+}`
