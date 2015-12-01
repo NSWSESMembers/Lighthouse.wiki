@@ -1,0 +1,1 @@
+contentViewModel.selectedJobs.peek(); - selected jobs on the page
